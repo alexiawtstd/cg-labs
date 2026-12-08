@@ -1,0 +1,8 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "lab4\\out\\build\\x64-debug",
+      "lab4\\out\\build\\x64-release"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate"
+		},
+		{
+			"file" : "C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate.rule"
+		},
+		{
+			"file" : "C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate-complete.rule"
+		},
+		{
+			"file" : "C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-build.rule"
+		},
+		{
+			"file" : "C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-configure.rule"
+		},
+		{
+			"file" : "C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-download.rule"
+		},
+		{
+			"file" : "C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-install.rule"
+		},
+		{
+			"file" : "C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-patch.rule"
+		},
+		{
+			"file" : "C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-test.rule"
+		},
+		{
+			"file" : "C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"vk-bootstrap-populate"
+		],
+		"name" : "vk-bootstrap-populate"
+	}
+}

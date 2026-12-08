@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "_deps/vulkan-headers-build",
+		"source" : "out/build/x64-debug/_deps/vulkan-headers-src"
+	}
+}

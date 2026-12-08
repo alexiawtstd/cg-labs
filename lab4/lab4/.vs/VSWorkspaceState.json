@@ -1,0 +1,14 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "out\\build\\x64-debug",
+      "out\\build\\x64-release"
+    ]
+  },
+  "ExpandedNodes": [
+    "",
+    "\\textures"
+  ],
+  "SelectedNode": "\\textures\\checker_specular.png",
+  "PreviewInSolutionExplorer": false
+}

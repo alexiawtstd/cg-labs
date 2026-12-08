@@ -1,0 +1,3 @@
+C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/imgui-subbuild/CMakeFiles/imgui-populate.dir
+C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/imgui-subbuild/CMakeFiles/edit_cache.dir
+C:/labsCG/lab4/lab4/out/build/x64-debug/_deps/imgui-subbuild/CMakeFiles/rebuild_cache.dir
